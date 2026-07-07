@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Practice</title>
+        <style>
+            #dis img {
+                width: 30%;
+                height: auto;
+            }
+            #dis {
+                margin: auto;
+                display: none;
+            }
+            #image {
+                width: 60%;
+                height: auto;
+                margin: auto;
+            }
+        </style
+    </head>
+
+    <body id="b">
+        <button id="fb" onclick="pageInformation()">
+            information about this page
+        </button>
+
+        <button id="s" onclick="size()">Adjust Text size</button>
+        <hr />
+        <div id="demo" style="display: none">
+            <h3>welcome to this page!!</h3>
+            <p>
+                First my name is Endris Ali Mohammed. Actually this page is
+                created by me for a a tranning purpose.
+            </p>
+            <h4>The page is created by:</h4>
+            <ul>
+                <li>
+                    <b>HTML:</b> (Hyper Text Markup Language.)---it helps as to
+                    create the webpage skeleton structure.
+                </li>
+                <li>
+                    <b>CSS:</b> (Cascading StyleSheet.)--- it helps as to style
+                    ( to decorate) the page.
+                </li>
+                <li>
+                    <b>JAVASCRIPT:</b>---it helps as to make the page
+                    interactive.
+                </li>
+            </ul>
+        </div>
+        <hr />
+
+        <img src="image/hp.jpg" id="image" />
+
+        <br /><br />
+
+        <button onclick="Original()">
+            Original
+        </button>
+
+        <button onclick="changeFun()">Change</button>
+
+        <button
+            onclick="document.getElementById('image').style.display = 'none'"
+        >
+            Hide
+        </button>
+
+        <button
+            onclick="document.getElementById('image').style.display = 'block'"
+        >
+            Show
+        </button>
+
+        <button id="bu" onclick="toggleMode()">Night</button>
+        <button id="mo" onclick="imageFun()">More images</button>
+        <div id="dis">
+            <img src="image/1.jpg" alt="" />
+            <img src="image/2.jpg" alt="" />
+            <img src="image/3.jpg" alt="" />
+            <img src="image/4.jpg" alt="" />
+            <img src="image/5.jpg" alt="" />
+            <img src="image/10.jpg" alt="" />
+            <img src="image/7.jpg" alt="" />
+            <img src="image/8.jpg" alt="" />
+            <img src="image/9.jpg" alt="" />
+        </div>
+
+        <script>
+            // Function to change page themes
+            var isNight = false;
+            function toggleMode() {
+                if (isNight) {
+                    document.getElementById("b").style.backgroundColor =
+                        "white";
+                    document.getElementById("bu").innerHTML = "Night Mode";
+                    document.getElementById("b").style.color = "black";
+                    isNight = false;
+                } else {
+                    document.getElementById("b").style.backgroundColor =
+                        "black";
+                    document.getElementById("bu").innerHTML = "White mode";
+                    document.getElementById("b").style.color = "white";
+                    isNight = true;
+                }
+            }
+            //Function to show information
+            var isDisplayed = false;
+            function pageInformation() {
+                if (!isDisplayed) {
+                    document.getElementById("demo").style.display = "block";
+                    document.getElementById("fb").innerHTML = "Hide info...";
+                    isDisplayed = true;
+                } else {
+                    document.getElementById("demo").style.display = "none";
+                    document.getElementById("fb").innerHTML = "Get info...";
+                    isDisplayed = false;
+                }
+            }
+
+            //function to add text size
+            var x = 12;
+            function size() {
+                if (x == 12) {
+                    document.getElementById("demo").style.fontSize = "12px";
+                    document.getElementById("s").innerHTML = "12px";
+                    x = 13;
+                } else if (x == 13) {
+                    document.getElementById("demo").style.fontSize = "13px";
+                    document.getElementById("s").innerHTML = "13px";
+                    x = 14;
+                } else if (x == 14) {
+                    document.getElementById("demo").style.fontSize = "14px";
+                    document.getElementById("s").innerHTML = "14px";
+                    x = 15;
+                } else {
+                    document.getElementById("demo").style.fontSize = "12px";
+                    document.getElementById("s").innerHTML = "12px";
+                    x = 12;
+                }
+            }
+            // image interactivity Function.
+            var imageHide = true;
+            function imageFun() {
+                if (imageHide) {
+                    document.getElementById("dis").style.display = "block";
+                    document.getElementById("mo").innerHTML = "Hide images";
+                    imageHide = false;
+                } else {
+                    document.getElementById("dis").style.display = "none";
+                    document.getElementById("mo").innerHTML = "More images";
+                    imageHide = true;
+                }
+            }
+            var numeric = 1;
+            var charctor = ".jpg";
+            function Original(){
+              numeric=1;
+              document.getElementById('image').src = 'image/hp.jpg'
+            }
+            function changeFun() {
+                var name = numeric + charctor;
+                console.log(name);
+                document.getElementById("image").src = "image/" + name;
+                numeric++;
+            }
+            
+        </script>
+    </body>
+</html>

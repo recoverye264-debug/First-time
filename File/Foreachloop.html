@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>foreach() loop</title>
+</head>
+<body>
+  <button class="js-btn">AddEventListner practice</button><br>
+  <script>
+    let array = [
+      'Endris',
+      'Ali',
+      'Mohammed'
+      ];
+      
+      //looping through the array.
+      array.forEach(
+        (value, index) => {
+          document.body.innerHTML += `${index+1}. ${value} <br>`;
+        }
+        );
+      const buttenElement = document.querySelector('.js-btn');
+      console.log(buttenElement);
+      buttenElement.addEventListener('click', () => {
+        document.body.innerHTML += `This text is added when you click the button by the method of addEventListener()`;
+      });
+      
+      // array and related implimentation.
+      let data = ['Endris',
+                   'Ahmed',
+                   'Abdu',
+                   'yesuf'
+                    ];
+                    
+        document.body.innerHTML += `<h3>Normal Array</h3>`;
+          data.forEach((value, index) => {
+            document.body.innerHTML += `${value}<br>`;
+          });
+        data.splice(0,1);
+        document.body.innerHTML += `<h3>after splicing</h3>`;
+          data.forEach((value, index) => {
+            document.body.innerHTML += ` ${value}<br>`;
+          });
+          
+          //numbered arrey
+          let numArray = [1,2,4,30,23,2,4,5];
+          document.body.innerHTML += '<h3>The normal array:</h3>[';
+          numArray.forEach((value, index) => {
+            document.body.innerHTML +=`${value}`;
+            if(index+1!=numArray.length){
+            document.body.innerHTML +=`, `;
+            }
+          });
+          document.body.innerHTML += `]<h3>After mapping:</h3>[
+          ${numArray.map((value,index) => {
+            return value*2;
+          })}]<h3>filtering even numbers from orginal array</h3>[
+          ${numArray.filter((value, index) => {
+            return value % 2 == 0;
+          })}]
+          `;
+  </script>
+</body>
+</html>

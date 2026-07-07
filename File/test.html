@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>test</title>
+    </head>
+    <body>
+        <header>
+            <nav class="navigation" id="navigationId">
+                <ul class="menu">
+                    <li class="listT">home</li>
+                    <li class="listT" id="abt">about</li>
+                    <li class="listT">developer</li>
+                    <li class="listT" id="serv">service</li>
+                    <li class="listT" onclick="display()">
+                        department
+                        <ol class="limenu">
+                            <li class="insideli">computer science</li>
+                            <li class="insideli">information technology</li>
+                            <li class="insideli">information system</li>
+                        </ol>
+                    </li>
+                    <li class="listT">other</li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <p id="para1">This page is for tranning of js.</p>
+            <a href="index.html" id="linkIndex">go to</a>
+
+            <div class="contener">
+                <form action="" method="get" accept-charset="utf-8">
+                    <h1>Login page</h1>
+                    <table border="1">
+                        <tr>
+                            <td>
+                                <input
+                                    type="text"
+                                    name="nm"
+                                    id="name"
+                                    value=""
+                                    placeholder="Enter your name" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input
+                                    type="password"
+                                    id="pwd"
+                                    placeholder="Enter password" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="submit" id="btn">
+                                    <a
+                                        href="index.html"
+                                        id="atag"
+                                        onclick="validate()"
+                                        >login</a
+                                    >
+                                </button>
+                                <br />
+                                <p id="para"></p>
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </div>
+        </main>
+        <script
+            type="text/javascript"
+            charset="utf-8"
+            src="js/test.js"></script>
+    </body>
+</html>

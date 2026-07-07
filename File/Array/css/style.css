@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.list-containor {
+  display: inline-block;
+  background-color: pink;
+  width: 25%;
+  margin: 10px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+  padding: 10px;
+  text-align: center;
+}
+button {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(12,33,110);
+  color: white;
+  border: none;
+}
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+}
+@media (min-width: 940px) {
+  .list-containor {
+    width: 20%;
+  }
+}

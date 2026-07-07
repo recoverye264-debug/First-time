@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Any Test</title>
+</head>
+<body>
+  <h3 id="heading" class="yy"> This is the text.</h3>
+  <h3 id="heading3" class="yy"> This is the h3 text.</h3>
+  <input type="text" onkeydown="typingTeaker()">
+  <p class="paragra"></p>
+  
+  <script type="text/javascript" charset="utf-8">
+    
+    let result = document.getElementById('heading3');
+    console.log(result);
+    result.style.backgroundColor = "green";
+    result.style.color = "red";
+    let result2 = document.querySelector("yy");
+    console.log(result2);
+    let result3 = document.getElementsByClassName("yy");
+    console.log(result3);
+    result3[0].style.backgroundColor = "pink";
+    result3[1].style.backgroundColor = "pink";
+    result.textContent = "This is changed by js";
+    
+    // creatting the element adding and inserting un the proper position.
+    let element = document.createElement("p");
+    console.log(element);
+    element.textContent = "This element is created by js the tag, the content, etc..";
+    document.body.appendChild(element);
+   // document.body.removeChild(element);
+   
+   //my alert box. writte endris('value').
+   function endris(text){
+     alert(text);
+   }
+   
+   //calling my alert function
+   endris('Aselamu Aleykum!!');
+   
+   //converting the js object to JSON
+   // creating js object
+   let myInfo = {
+     name: 'Endris',
+     age: 23,
+     sex: 'Male'
+   };
+   console.log(myInfo);
+   
+   //converting to JSON
+   let jsonFile = JSON.stringify(myInfo);
+   console.log(jsonFile);
+   
+   //converting again into jsonFile to js
+   let jsFile = JSON.parse(jsonFile);
+   console.log(jsFile);
+   
+   
+   //saving the data on to localStorage.
+   //console.log(JSON.parse(localStorage.getItem(name)));
+   //localStorage.setItem("name", "Endris Ali Mohammed");
+   
+   //another one. by the way the local storage support only string
+   //let's save the above object into local storage.
+   //localStorage acepts two value the first is name of data ,and the second one is the data it self.
+   //localStorage.setItem("mydata", JSON.stringify(myInfo))
+  // console.log(localStorage.getItem(mydata));
+   
+   
+   //keydown event.
+   function typingTeaker(){
+   console.log('You are Typing in the input bar.');
+   console.log(event);
+   console.log(event.key);
+   }
+  </script>
+</body>
+</html>

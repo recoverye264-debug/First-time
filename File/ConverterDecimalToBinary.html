@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>convertor</title>
+  <style>
+  body {
+    background-color: #35424a;
+  }
+  .containor {
+    background-color: #6839;
+    width: 80%;
+    padding: 35px;
+    margin: auto;
+    border-radius: 5px;
+  }
+  .til {
+    text-align: center;
+  }
+    button {
+      background-color: #c6b;
+      padding: 5px;
+      border-style: none;
+      border-radius: 5px;
+      box-shadow: 10px 10px 5px rgba(0,0,0,0.15);
+    }
+    input {
+      border: none;
+      background-color: transparent;
+      border-bottom: 1px solid rgb(232,60,10);
+      border-radius: 5px;
+      box-shadow: 10px 10px 5px rgba(0,0,0,0.15);
+    }
+  
+  </style>
+</head>
+<body>
+  <div class="containor">
+    <h1 class="til">Convertor</h1>
+  <h2>To convert decimal to binary</h2>
+  <input type="number" name="" class="input kk">
+  <button onclick="display()">convert</button>
+  <h3 id="result" class="til"></h2>
+  
+  <h2>To convert   binary to decimal</h2>
+  <input type="number" name="" class="inputbinary kk">
+  <button onclick="display2()">convert</button>
+  <h3 id="result2" class="til"></h2>
+  </div>
+  
+   <script>
+    
+    //to convert decimal to bionary
+    function decimaltobionary(dec){
+      return (dec >>> 0).toString(2);
+    }
+    
+    // To convert   binary to decimal
+    function binarytodecimal(bina){
+      return parseInt(bina, 2).toString(10);
+    }
+    //
+    function display(){
+      let inputtag = document.querySelector(".input");
+      let answer = decimaltobionary(inputtag.value);
+      let space = document.querySelector("#result").innerHTML = `Decimal: ${inputtag.value}<br>Binary:<span>${answer}</span>`;
+      let styling = document.querySelector("span");
+     styling.style.color = "pink";
+      
+    }
+    
+    function display2(){
+      let inputtag = document.querySelector(".inputbinary");
+      let answer = binarytodecimal(inputtag.value);
+      let space = document.querySelector("#result2").innerHTML = `Binary: ${inputtag.value}<br>Decimal: <span>${answer}</span>`;
+      let style2 = document.querySelector("span");
+      style2.style.color = "pink";
+    }
+  </script> 
+</body>
+</html>

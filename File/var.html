@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>var</title>
+</head>
+<body>
+    <p id="para1">This is not display.</p>
+    <p id="para2"></p>
+    <p id="para3">this is not display when you click the button.</p>
+    <p id="para4"></p>
+    <p id="para5"></p>
+    <button title="this buttun change two paragaphs,the second and the third" onclick="myfunction()">click</button>
+        <br>
+    <script>
+        var x, y, z;
+        x=5;
+        y=6;
+        z=x+y;
+        document.getElementById('para1').innerHTML=('the value of z is ' + z +'.');
+        document.getElementById('para2').innerHTML=("This is the second statment,if you click the button you can't show this one");
+        function myfunction(){
+            document.getElementById('para3').innerHTML=('This overwrite the paragaph3 containts.');
+            document.getElementById('para2').innerHTML=('This is the second statment,you see this is another one');
+            document.getElementById('para4').innerHTML=
+            "This kind of writting is allowed,which? you can see in the code!!";
+            document.getElementById('para5').innerHTML=("this is equvalent \
+            the above. which? I told you you can see in the code!!");
+        }
+        document.writeln('This is the another conteint.')
+        document.writeln('This is the another conteint written by document.writeln(); like the above.')
+    </script>
+</body>
+</html>

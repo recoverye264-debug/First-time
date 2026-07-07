@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>asyncrones</title>
+</head>
+<body>
+  <h1>asyncrones practice</h1>
+  <script>
+    console.log("hi");
+    setTimeout(()=>{console.log("time out negn.")},3000);
+    console.log("last line")
+    
+    
+    // the first is function argumment and the second is time.
+    setTimeout(myfunction,2000);
+    
+    function myfunction(){
+      console.log("i am called by set time out!!");
+    }
+    
+    //fetch promice
+    fetch("http://gssggsgsg.me/api").then((res)=>res.json()).then((data)=> console.log(data.results[0])).catch((err)=> console.log("some thing wents wrong!", err));
+    
+    
+    // setInterval
+    setInterval(myfunfortranning, 400);
+    
+    
+     function myfunfortranning(){
+      console.log("i am called by set interval!!");
+    }
+  </script>
+  
+</body>
+</html>

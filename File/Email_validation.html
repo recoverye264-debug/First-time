@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <script type="text/javascript">
+    function validateEmail() {
+      var emailID = document.myForm.EMail.value;
+      var atpos = emailID.indexOf("@");
+      var dotpos = emailID.lastIndexOf(".");
+      console.log(atpos +"  " + dotpos);
+      if (atpos < 1 || (dotpos - atpos < 2)) {
+        alert("Please enter correct email ID")
+        document.myForm.EMail.focus();
+        return false;
+      }
+      return true;
+    }
+  </script>
+
+</head>
+<body>
+  <form action="" name="myForm" onsubmit="return(validateEmail())">
+    <label for="">EMail</label><input type="text" name="EMail" />
+  <input type="submit" value="Submit" />
+</form>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>constructor</title>
+</head>
+<body>
+  
+  <h1>constructor</h1>
+  <script type="text/javascript" charset="utf-8">
+    
+    // This is the constructor 5hat helps to like a blueprint.
+    function Student(fn, ln, age){
+      this.firstName = fn,
+      this.lastName = ln,
+      this.age = age
+    }
+    
+    // creating the object by using the above constructor.
+    var firstStudent = new Student("Endris", "Ali", 23);
+    var secondStudent = new Student("Ahmed", "kedr", 54);
+    var thirdStudent = new Student("seid", "muhe", 20);
+    
+    // accessing the object to visualized.
+    console.log(firstStudent);
+    console.log(secondStudent);
+    console.log(thirdStudent);
+    
+  </script>
+</body>
+</html>

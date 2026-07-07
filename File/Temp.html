@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hard Probability Test - True/False</title>
+</head>
+
+<body>
+
+<h2>Hard True / False Questions</h2>
+<p>Select True or False, then click Submit.</p>
+
+<form id="quizForm">
+
+  <ol>
+    <li>
+      If two events are mutually exclusive, they are always independent.
+      <br>
+      <label><input type="radio" name="q1" value="T"> True</label>
+      <label><input type="radio" name="q1" value="F"> False</label>
+    </li>
+    <br>
+
+    <li>
+      The probability of an impossible event is 1.
+      <br>
+      <label><input type="radio" name="q2" value="T"> True</label>
+      <label><input type="radio" name="q2" value="F"> False</label>
+    </li>
+    <br>
+
+    <li>
+      The complement of an event A and A are mutually exclusive.
+      <br>
+      <label><input type="radio" name="q3" value="T"> True</label>
+      <label><input type="radio" name="q3" value="F"> False</label>
+    </li>
+    <br>
+
+    <li>
+      In independent events, P(A ∩ B) = P(A) × P(B).
+      <br>
+      <label><input type="radio" name="q4" value="T"> True</label>
+      <label><input type="radio" name="q4" value="F"> False</label>
+    </li>
+    <br>
+
+    <li>
+      The sample space can contain an infinite number of outcomes.
+      <br>
+      <label><input type="radio" name="q5" value="T"> True</label>
+      <label><input type="radio" name="q5" value="F"> False</label>
+    </li>
+  </ol>
+
+  <button type="button" onclick="checkAnswers()">Submit</button>
+
+</form>
+
+<h3 id="result" style="color: green; text-align: center;"></h3>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+
+  const answers = {
+    q1: "F",
+    q2: "F",
+    q3: "T",
+    q4: "T",
+    q5: "T"
+  };
+
+  for (let q in answers) {
+    let selected = document.querySelector('input[name="'+q+'"]:checked');
+    if (selected && selected.value === answers[q]) {
+      score++;
+    }
+  }
+
+ 
+    if(score===5){
+       document.getElementById("result").innerHTML =
+    "Your Score: " + score + " / 5 <br> All are correct!! <br> Congradulation!!";
+    } else {
+       document.getElementById("result").innerHTML =
+    "Your Score: " + score + " / 5";
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>function</title>
+        <style type="text/css" media="all">
+            h1 {
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>function defination and declarations and others</h1>
+        <hr />
+        <p>
+            <b><i>function</i></b> are
+        </p>
+        <p>
+            There are two kind of function <b>buit in</b> and
+            <b>user defined function.</b>
+        </p>
+        <hr />
+        <p>
+            <b><i>Algorithm</i> is</b>
+        </p>
+        <p>
+            <b><i>Algorithm</i></b> writting by solving different problems.
+        </p>
+        <h3>Questions</h3>
+        <ol>
+            <li>
+                yetezeberareku upperczse and lowercase wst lowercazochun memret
+                ena balubet order metsaf.
+            </li>
+        </ol>
+        <h3>Answers</h3>
+        <pre>
+    <b>1. <u>understanding the problem</u></b>
+    <b>2. <u>solving it on the paper</u></b>
+    <b>3. <u>making for it a general formula </u></b>
+    <b>4. <u>pseudo code</u></b>
+        - define the function that accepts one argument
+        - check if it is string.
+               -if it is not 
+                       - return error message.
+               - if it is yes
+                       - pass to next one.
+         - convert it into array by using split() method.
+         - create an array variable to store all lowercase letters.
+         - create another string variable to store the final result by converting using the mothed join().
+         - construct a loop to itrate for each index.
+         - inside the loop check each index value.
+                   -if it is lowercase store in the storege variable by push() method.
+                   -if it is uppercase continue
+         - after the index finished retern the result.
+    <b>5. <u>translating the pseudo code into the given language ( in our case the languadge is Javascript) and collect them together.</u></b>
+         - define the function that accepts one argument
+                function lowercasefilter(a)
+        - check if it is string.
+               -if it is not 
+                       - return error message.
+               - if it is yes
+                       - pass to next one.
+                   if( typeof(a)!== "string"){
+                     alert("the input you entered is not a string");
+                     break;
+                   }
+         - convert it into array.
+             a.split("");
+         - create an array variable to store all lowercase letters.
+               let storage =[];
+         - create another string variable to store the final result by converting using the mothed join().
+               let result;
+         - construct a loop to itrate for each index.
+               for( i = 0; i<=a.length-1;i++){}
+         - inside the loop check each index value.
+                   -if it is uppercase skip and continue
+                   -if it is lowercase store in the storege variable by push() methed.
+               for( i = 0; i<=a.length-1;i++){
+                 if(a[i] == a[i].toUpperCase()){
+                    continue;
+                 } else {
+                   storage.push(a[i]);
+                 }
+
+               }
+         - after the index finished join() them and store it in the result variable.
+             
+             for( i = 0; i<=a.length-1;i++){
+                 if(a[i] == a[i].toUpperCase()){
+                    continue;
+                 } else {
+                   storage.push(a[i]);
+                 }
+               }
+              result = storage.join();
+               
+         - then retern the result.
+             for( i = 0; i<=a.length-1;i++){
+                 if(a[i] == a[i].toUpperCase()){
+                    continue;
+                 } else {
+                   storage.push(a[i]);
+                 }
+                 result = storage.join();
+                 return result;
+               }
+        - after translating collect the code together.
+             <b>
+               function lowercasefilter(a){
+                  if( typeof(a)!== "string"){
+                     alert("the input you entered is not a string");
+                     break;
+                   }
+                   a.split("");
+                   let storage =[];
+                   let resylt;
+               for( i = 0; i<=a.length-1;i++){
+                 if(a[i] == a[i].toUpperCase()){
+                    continue;
+                 } else {
+                   storage.push(a[i]);
+                 }
+               }
+              result = storage.join();
+               return result;
+               }
+             </b>
+     <b>6. <u>testing</u></b>
+         - calling the function
+                  => let filtered = lowercasefilter("WeHSHnHdrQsOZ"); => accessing the above function for testing purpose.
+                  => console.log(filtered); => displaying the result on the console to visualize.
+                  => filtered = lowercasefilter("555WeHSHnHdrQsOZaGKli");
+                  => console.log(filtered);
+                  => filtered = lowercasefilter(47865433287665432);
+                  => filtered = lowercasefilter("");
+                  => console.log(filtered);
+                  
+  </pre>
+        <hr />
+        <h3>DOM (document object model) manupulation.</h3>
+        <pre>
+    I set the DOM manupulation technique in the javascript below by commenting the title by Object nesting.
+    let document = {
+              html: {
+                head: {
+                  title: {
+                    value: "This is the title"
+                  }
+                }
+                body: {
+                  h1:{
+                  value: "This is the DOM manipulation visualizing",
+                  }
+                  p: {
+                  value: "I sett the documentt by adding additinal t because the it is diclare already."
+                  }
+                }
+              }
+            }
+            
+  </pre
+        >
+
+        <script type="text/javascript" charset="utf-8">
+            //function defination and declarations
+            function myfunction1() {
+                console.log("This is one kind");
+            }
+            var myfunction2 = function () {
+                console.log("This is another way");
+            };
+            var myfunction3 = () => {
+                console.log("This is also another way");
+            };
+
+            // function calling
+            myfunction1();
+            myfunction2();
+            myfunction3();
+
+            //The bellow switch help to say welcome the user of this web site
+            let day = new Date();
+            switch (day.getDay()) {
+                case 0:
+                    alert("wellcome in this website!! Today is Sunday ");
+                    break;
+                case 1:
+                    alert("wellcome in this website!! Today is Monday ");
+                    break;
+                case 2:
+                    alert("wellcome in this website!! Today is Tuesday ");
+                    break;
+                case 3:
+                    alert("wellcome in this website!! Today is Wednesday ");
+                    break;
+                case 4:
+                    alert("wellcome in this website!! Today is Thursday ");
+                    break;
+                case 5:
+                    alert("wellcome in this website!! Today is Friday ");
+                    break;
+                case 6:
+                    alert("wellcome in this website!! Today is Saturday ");
+                    break;
+
+                default:
+                    alert("Welcome in this website!!");
+                    break;
+            }
+
+            // User authontication
+            const password = 1234;
+            const name = "Endris";
+
+            if (
+                password === confirm("Enter the password:") &&
+                name === confrim("Enter your name:")
+            ) {
+                alert("Aselamu Aleykum" + name);
+            } else {
+                alert(
+                    "You are unregistered user. But you can access this not the others!"
+                );
+            }
+
+            // Algoriths writting function
+            function lowercasefilter(a) {
+                if (typeof a !== "string") {
+                    console.log("the input you entered is not a string");
+                    return;
+                }
+                a.split("");
+                let storage = [];
+                let result;
+                for (i = 0; i <= a.length - 1; i++) {
+                    if (a[i] == a[i].toUpperCase()) {
+                        continue;
+                    } else {
+                        storage.push(a[i]);
+                    }
+                }
+                result = storage.join("");
+                return result;
+            }
+
+            let filtered = lowercasefilter("WeHSHnHdrQsOZ"); // accessing the above function for testing purpose.
+            console.log(filtered);
+            filtered = lowercasefilter("555WeHSHnHdrQsOZaGKli");
+            console.log(filtered);
+            filtered = lowercasefilter(47865433287665432);
+            filtered = lowercasefilter("");
+            console.log(filtered);
+            filtered = lowercasefilter("4&$$l&&$$€&7865o4332€$=€=o€87k665432");
+            console.log(filtered);
+
+            // The below is ...x is helps to list array elements normally.
+            let x = [1, 3, 63, 1, 6, 7];
+            console.log(...x);
+
+            //nested object.
+            let documentt = {
+                html: {
+                    head: {
+                        title: {
+                            value: "This is the title"
+                        }
+                    }
+                }
+            };
+
+            // accessing the above
+            console.log(documentt.html.head.title.value);
+        </script>
+    </body>
+</html>

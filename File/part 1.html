@@ -1,0 +1,84 @@
+<html>
+    <head>
+        <title>Endris Ali's Page</title>
+    </head>
+    <body>
+        <h1>Endris Ali</h1>
+        <p>
+            Hello! I am learning HTML step by step. This is my first web page. I
+            will build more pages soon!
+        </p>
+        <button
+            onclick="
+                alert('This is my first javascript!');
+                alert('you can go to console to see another one!');
+                alert(`calculation: $ { 2 + 3}`);
+            "
+        >
+            click here to see sth!
+        </button>
+        <table border="1">
+            <tr>
+                <td>row 1, cell 1</td>
+                <td>row 1, cell 2</td>
+            </tr>
+            <tr>
+                <td>row 2, cell 1</td>
+                <td>row 2, cell 2</td>
+            </tr>
+        </table>
+        <select name="" id="">
+            <option value=""></option>
+            <option value="first">first</option>
+            <option value="second">second</option>
+        </select>
+        <a href="about.html" target="dd">about</a><br />
+        <iframe src="" width="70%" height="auto" name="dd"></iframe><br /><br />
+
+        <button onclick="console.log(`cartQuantity: ${cartQuantity}`)">
+            Show Quantity
+        </button>
+        <button
+            onclick="
+                cartQuantity = cartQuantity + 1;
+                console.log(`cartQuantity: ${cartQuantity}`);
+            "
+        >
+            Add Cart
+        </button>
+        <button
+            onclick="
+                cartQuantity = cartQuantity + 2;
+                console.log(`cartQuantity: ${cartQuantity}`);
+            "
+        >
+            +2
+        </button>
+        <button
+            onclick="
+                cartQuantity = cartQuantity + 3;
+                console.log(`cartQuantity: ${cartQuantity}`);
+            "
+        >
+            +3
+        </button>
+        <button
+            onclick="
+                cartQuantity = 0;
+                console.log('cart was reset!');
+                console.log(`cartQuantity: ${cartQuantity}`);
+            "
+        >
+            Rest Cart
+        </button>
+
+        <script>
+            //to popoup and to write into console
+            alert("My name is Endris");
+            console.log("Welcome to console!");
+            //variables
+            let cartQuantity = 0;
+            console.log(cartQuantity);
+        </script>
+    </body>
+</html>
